@@ -1,4 +1,4 @@
-This is a repository for the test suite for DirectX Tool Kit for DirectX 12 on [GitHub](https://github.com/Microsoft/DirectXTK12).
+This is a repository for the test suite for _DirectX Tool Kit for DirectX 12_ on [GitHub](https://github.com/Microsoft/DirectXTK12).
 
 # Setup
 
