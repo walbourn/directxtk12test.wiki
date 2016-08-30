@@ -20,4 +20,4 @@ This test covers the DirectX 12 graphics components for Windows desktop (aka Win
 This covers the DirectX 12 graphics components for Universal Windows Platform (UWP) apps.
 
 ## Xbox One
-This repo does not contain the Xbox One XDK versions of the _DirectX Tool Kit_ tests.
+This repo does contains the Xbox One XDK test artifacts, but building them requires access to the Xbox One XDK. See the [wiki](https://github.com/Microsoft/DirectXTK12/wiki/DirectXTK#xbox-one-xdk) for details on building the required shaders.
