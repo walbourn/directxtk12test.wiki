@@ -6,6 +6,7 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 12_ on
 * `git clone https://github.com/Microsoft/DirectXTK12.git`
 * `cd DirectXTK12`
 * `git clone https://github.com/walbourn/directxtk12test.git Tests`
+* `git clone https://github.com/Microsoft/DirectXTK12.wiki.git wiki`
 
 # Coverage
 
