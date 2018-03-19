@@ -12,7 +12,7 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 12_ on
 
 Tests for Audio, GamePad, Keyboard, Mouse, and SimpleMath are in the [DirectX Tool Kit for DirectX 11 Test Suite](https://github.com/walbourn/directxtktest).
 
-## DirectXTK_Tests_Desktop_2015_Win10
+## DirectXTK_Tests_Desktop_2015_Win10, DirectXTK_Tests_Desktop_2017_Win10
 
 This test covers the DirectX 12 graphics components for Windows desktop (aka Windows classic) on Windows 10.
 
@@ -22,3 +22,5 @@ This covers the DirectX 12 graphics components for Universal Windows Platform (U
 
 ## Xbox One
 This repo does contains the Xbox One XDK test artifacts, but building them requires access to the [Xbox One XDK](https://developer.xboxlive.com/). See the [wiki](https://github.com/Microsoft/DirectXTK12/wiki/DirectXTK#xbox-one-xdk) for details on building the required shaders.
+
+They are built using individual ``x_XboxOneXDK_2015.sln`` / ``x_XboxOneXDK_2017.sln`` files. Note also that the 2015 and 2017 versions use the same intermediate file folders so you should only build one set or the other.
