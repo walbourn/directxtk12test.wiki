@@ -27,7 +27,7 @@ They are built using individual ``x_XboxOneXDK_2015.sln`` / ``x_XboxOneXDK_2017.
 
 # Command line options
 
-The PC versions of the test support the following command-line switches:
+The PC versions of the test suite support the following command-line switches:
 
 * ``-forcewarp`` Forces the use of the WARP software device. Normally this only gets used as a fallback if no hardware is found.
 
