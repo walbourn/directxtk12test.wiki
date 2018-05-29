@@ -24,3 +24,13 @@ This covers the DirectX 12 graphics components for Universal Windows Platform (U
 This repo does contains the Xbox One XDK test artifacts, but building them requires access to the [Xbox One XDK](https://developer.xboxlive.com/). See the [wiki](https://github.com/Microsoft/DirectXTK12/wiki/DirectXTK#xbox-one-xdk) for details on building the required shaders.
 
 They are built using individual ``x_XboxOneXDK_2015.sln`` / ``x_XboxOneXDK_2017.sln`` files. Note also that the 2015 and 2017 versions use the same intermediate file folders so you should only build one set or the other.
+
+# Command line options
+
+The PC versions of the test support the following command-line switches:
+
+* ``-forcewarp`` Forces the use of the WARP software device. Normally this only gets used as a fallback if no hardware is found.
+
+* ``-minpower`` When run on Windows 10 April 2018 Update (Version 1803) and built using VS 2017 (15.7 update) with the Windows 10 SDK (17134), the test suite will prefer the use of ``DXGI_GPU_PREFERENCE_HIGH_PERFORMANCE`` devices by default. If this switch is provided, then it will prefer the use of ``DXGI_GPU_PREFERENCE_MINIMUM_POWER`` instead. This primarily impacts hybrid graphics systems to force selection between AMD/NVIDIA and Intel Integrated devices.
+
+* ``-adapter:n`` Forces the use of a particular adapter at index ``n`` (0-based). If the adapter index is invalid, you'll end up with WARP.
