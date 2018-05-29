@@ -29,7 +29,9 @@ They are built using individual ``x_XboxOneXDK_2015.sln`` / ``x_XboxOneXDK_2017.
 
 The PC versions of the test suite support the following command-line switches:
 
-* ``-forcewarp`` Forces the use of the WARP software device. Normally this only gets used as a fallback if no hardware is found.
+* ``-forcewarp`` Forces the use of the WARP12 software device. Normally this only gets used as a fallback if no hardware is found.
+
+> Note that WARP12 is only available on Developer Systems with the Windows 10 _Graphics Tools_ optional feature enabled. It's not supported for retail systems.
 
 * ``-minpower`` When run on Windows 10 April 2018 Update (Version 1803) and built using VS 2017 (15.7 update) with the Windows 10 SDK (17134), the test suite will prefer the use of ``DXGI_GPU_PREFERENCE_HIGH_PERFORMANCE`` devices by default. If this switch is provided, then it will prefer the use of ``DXGI_GPU_PREFERENCE_MINIMUM_POWER`` instead. This primarily impacts hybrid graphics systems to force selection between AMD/NVIDIA and Intel Integrated devices.
 
