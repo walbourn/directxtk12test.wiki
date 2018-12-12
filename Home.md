@@ -10,7 +10,7 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 12_ on
 
 # Coverage
 
-Tests for Audio, GamePad, Keyboard, Mouse, and SimpleMath are in the [DirectX Tool Kit for DirectX 11 Test Suite](https://github.com/walbourn/directxtktest).
+Some additional tests for Audio and SimpleMath are in the [DirectX Tool Kit for DirectX 11 Test Suite](https://github.com/walbourn/directxtktest).
 
 ## DirectXTK_Tests_Desktop_2015_Win10, DirectXTK_Tests_Desktop_2017_Win10
 
