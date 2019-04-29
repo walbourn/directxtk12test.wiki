@@ -10,15 +10,15 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 12_ on
 
 # Coverage
 
-Some additional tests for Audio and SimpleMath are in the [DirectX Tool Kit for DirectX 11 Test Suite](https://github.com/walbourn/directxtktest).
+The BasicAudio and SimpleMath tests are in the [DirectX Tool Kit for DirectX 11 Test Suite](https://github.com/walbourn/directxtktest).
 
-## DirectXTK_Tests_Desktop_2015_Win10, DirectXTK_Tests_Desktop_2017_Win10
+## DirectXTK_Tests_Desktop_2015_Win10, DirectXTK_Tests_Desktop_2017_Win10, DirectXTK_Tests_Desktop_2019_Win10
 
-This test covers the DirectX 12 graphics components for Windows desktop (aka Windows classic) on Windows 10.
+This test covers the DirectX 12 graphics components for Windows desktop (aka Windows classic) on Windows 10 along with input and audio.
 
 ## DirectXTK_Tests_Windows10
 
-This covers the DirectX 12 graphics components for Universal Windows Platform (UWP) apps.
+This covers the DirectX 12 graphics components for Universal Windows Platform (UWP) apps along with input and audio.
 
 > When run on UWP on Xbox One, you must have Game Mode enabled for DirectX 12 to work correctly (otherwise on a development machine it will fall back to WARP12, and on a retail machine it will fail to run at all). It's recommended you set the option _Treat UWP apps as games by default_ in the [Device Portal](https://docs.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-xbox) for your development & testing Xbox One consoles. See [this blog post](https://blogs.msdn.microsoft.com/chuckw/2017/12/15/directx-and-uwp-on-xbox-one/) for more information.
 
