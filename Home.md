@@ -46,6 +46,7 @@ The UWP tests are all deployed for testing, and will remain on your system until
 ```
 $directxtk12tests = @(
 "a87d6952-750e-443e-9862-1e6199009116",
+"1a6f4dda-154e-454c-804d-3c415bb007f0",
 "79b4320b-4ee4-4f6d-8744-635cc277854a",
 "9adc30a6-2c8b-4aa5-8fa2-ea38daaab77b",
 "26f04fce-0939-4a02-9e7e-d5311d51d842",
