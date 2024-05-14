@@ -2,11 +2,27 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 12_ on
 
 # Setup
 
-* `cd mypath`
-* `git clone https://github.com/Microsoft/DirectXTK12.git`
-* `cd DirectXTK12`
-* `git clone https://github.com/walbourn/directxtk12test.git Tests`
-* `git clone https://github.com/Microsoft/DirectXTK12.wiki.git wiki`
+* Install git
+* Install and initialize git-LFS
+* Install CMake, Ninja, and MSVC or clang/LLVM for Windows
+
+```
+git clone https://github.com/Microsoft/DirectXTK12.git
+cd DirectXTK12
+git clone https://github.com/walbourn/directxtk12test.git Tests
+git clone https://github.com/Microsoft/DirectXTK12.wiki.git wiki
+```
+
+# Running tests
+
+CTest is supported
+
+```
+cd DirectXTK12
+cmake --preset=x64-Debug
+cmake build out\build\x64-Debug
+ctest --preset=x64-Debug
+```
 
 # Coverage
 
