@@ -13,6 +13,14 @@ git clone https://github.com/walbourn/directxtk12test.git Tests
 git clone https://github.com/Microsoft/DirectXTK12.wiki.git wiki
 ```
 
+Optionally some tests can also consume extra test image files from **DirectXTex**.
+
+```
+git clone https://github.com/walbourn/directxtexmedia.git  (requires git-LFS)
+```
+
+Create an environment variable ``DIRECTXTEX_MEDIA_PATH`` to point to the clone of **directxtexmedia**.
+
 # Running tests
 
 CTest is supported
