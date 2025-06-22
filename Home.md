@@ -80,6 +80,7 @@ $directxtk12tests = @(
 "dfb8069a-cead-4f73-8750-bd81e4b65ea5",
 "fda1cc39-3005-4512-ab08-ed383869d808",
 "39f480b4-a3c3-41ae-a506-d5232215b9db",
+"f38e568f-bb6e-4687-b7d0-a1240fb2a302",
 "bc65c826-264c-40fa-af7f-5ee9d35cf5b5",
 "d67e2c4d-6f17-4211-a433-7879ad7be0c3",
 "ac3d2d4b-e01a-46f9-8db9-30236784b9a0",
