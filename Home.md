@@ -48,7 +48,7 @@ This covers the DirectX 12 graphics components for Universal Windows Platform (U
 > When run on UWP on Xbox One, you must have Game Mode enabled for DirectX 12 to work correctly (otherwise on a development machine it will fall back to WARP12, and on a retail machine it will fail to run at all). It's recommended you set the option _Treat UWP apps as games by default_ in the [Device Portal](https://docs.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-xbox) for your development & testing Xbox One consoles. See [this blog post](https://walbourn.github.io/directx-and-uwp-on-xbox-series-x-s/) for more information.
 
 ## Xbox
-This repo does contains the Xbox One XDK / Game Development Kit (GDK) test artifacts, but building them requires access to the [XDK / GDK](https://developer.xboxlive.com/).
+This repo does contains the Xbox One XDK / Game Development Kit (GDK) test artifacts, but building them requires access to the [XDK / GDK](http://aka.ms/gdkx).
 
 They are built using individual ``x_GXDK_201x.sln`` solutions.
 
