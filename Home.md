@@ -5,6 +5,7 @@ This is a repository for the test suite for _DirectX Tool Kit for DirectX 12_ on
 * Install git
 * Install and initialize git-LFS
 * Install CMake, Ninja, and MSVC or clang/LLVM for Windows
+* Ensure "Graphics Tools" optional Windows feature is installed
 
 ```
 git clone https://github.com/Microsoft/DirectXTK12.git
