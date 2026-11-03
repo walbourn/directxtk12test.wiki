@@ -37,20 +37,20 @@ ctest --preset=x64-Debug
 
 The BasicAudio and SimpleMath tests are in the [DirectX Tool Kit for DirectX 11 Test Suite](https://github.com/walbourn/directxtktest).
 
-## DirectXTK_Tests_Desktop_201x_Win10
+## CTest
 
-This test covers the DirectX 12 graphics components for Windows desktop (aka Windows classic) on Windows 10 along with input and audio.
+These tests cover the DirectX 12 graphics components for Windows desktop (aka Windows classic) on Windows 10/Windows 11 along with input and audio.
 
 ## DirectXTK_Tests_Windows10
 
 This covers the DirectX 12 graphics components for Universal Windows Platform (UWP) apps along with input and audio.
 
-> When run on UWP on Xbox One, you must have Game Mode enabled for DirectX 12 to work correctly (otherwise on a development machine it will fall back to WARP12, and on a retail machine it will fail to run at all). It's recommended you set the option _Treat UWP apps as games by default_ in the [Device Portal](https://docs.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-xbox) for your development & testing Xbox One consoles. See [this blog post](https://blogs.msdn.microsoft.com/chuckw/2017/12/15/directx-and-uwp-on-xbox-one/) for more information.
+> When run on UWP on Xbox One, you must have Game Mode enabled for DirectX 12 to work correctly (otherwise on a development machine it will fall back to WARP12, and on a retail machine it will fail to run at all). It's recommended you set the option _Treat UWP apps as games by default_ in the [Device Portal](https://docs.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-xbox) for your development & testing Xbox One consoles. See [this blog post](https://walbourn.github.io/directx-and-uwp-on-xbox-series-x-s/) for more information.
 
 ## Xbox
 This repo does contains the Xbox One XDK / Game Development Kit (GDK) test artifacts, but building them requires access to the [XDK / GDK](https://developer.xboxlive.com/).
 
-They are built using individual ``x_XboxOneXDK_201x.sln`` / ``x_GXDK_201x.sln`` solutions.
+They are built using individual ``x_GXDK_201x.sln`` solutions.
 
 # Command line options
 
